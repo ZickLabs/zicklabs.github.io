@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zick Labs — Recomps de jogos clássicos para PC</title>
+  <meta name="description" content="Zick Labs é um estúdio independente dedicado a recompilar jogos clássicos para PC com código nativo, sem emulador e com todo o respeito ao original.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#06030b">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Zick Labs — Recomps de jogos clássicos para PC">
+  <meta property="og:description" content="Recompilação nativa de clássicos para PC. Conheça o estúdio, a equipe e os projetos em desenvolvimento.">
+  <meta property="og:image" content="https://aluisiokrauss621-png.github.io/zick-labs/assets/logo.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Zick Labs — Recomps de jogos clássicos para PC">
+  <meta name="twitter:description" content="Recompilação nativa de clássicos para PC.">
+  <meta name="twitter:image" content="https://aluisiokrauss621-png.github.io/zick-labs/assets/logo.png">
+
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="orb orb-1" aria-hidden="true"></div>
+  <div class="orb orb-2" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Zick Labs — página inicial">
+        <img src="assets/logo.png" alt="Logo Zick Labs" width="42" height="42">
+        <span class="brand-word">ZICK<span>LABS</span></span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navegação principal">
+        <a href="index.html" class="active" aria-current="page">Início</a>
+        <a href="index.html#estudio">O estúdio</a>
+        <a href="index.html#equipe">Equipe</a>
+        <a href="projetos.html">Projetos</a>
+      </nav>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-copy reveal in">
+        <p class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span>Estúdio independente de recompilação</p>
+        <h1>Clássicos não morrem.<br><span class="grad-text">Eles renascem.</span></h1>
+        <p class="lede">Zick Labs é um estúdio independente dedicado a recompilar jogos clássicos para PC. Código nativo, performance de verdade e todo o respeito ao original.</p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="projetos.html">
+            Ver projetos
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#equipe">Conheça a equipe</a>
+        </div>
+
+        <p class="hero-meta">
+          <span>Windows</span>
+          <span>Código nativo</span>
+          <span>Sem emulador</span>
+        </p>
+      </div>
+
+      <div class="hero-art reveal in" data-delay="1">
+        <div class="logo-stage">
+          <img class="hero-logo" src="assets/logo.png" alt="Logo neon da Zick Labs" width="460" height="460">
+          <div class="orbit" aria-hidden="true"></div>
+          <div class="chip chip--status"><span class="dot" aria-hidden="true"></span>Bancada ativa</div>
+          <div class="chip chip--build">Código // Nativo</div>
+          <div class="chip chip--rdr">RDR Recomp · Em breve</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-wrap container" aria-label="Números do estúdio">
+      <div class="stats reveal">
+        <div class="stat">
+          <span class="stat-num">02</span>
+          <span class="stat-label">Engenheiros</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">01</span>
+          <span class="stat-label">Projeto em forja</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">00</span>
+          <span class="stat-label">Atalhos</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">100%</span>
+          <span class="stat-label">Feito à mão</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="estudio">
+      <div class="section-head reveal">
+        <p class="label">// O estúdio</p>
+        <h2>Pequeno por escolha.<br>Obsessivo por natureza.</h2>
+      </div>
+
+      <div class="studio-grid">
+        <div class="studio-text reveal">
+          <p>A Zick Labs nasceu de uma teimosia simples: jogos clássicos merecem mais do que emuladores e gambiarras. Merecem rodar <strong>nativos</strong>, com a mesma alma — e com o PC inteiro a favor.</p>
+          <p>A gente trabalha devagar e em silêncio. Estuda o binário, entende o motor, reescreve o necessário. O resultado é um port de verdade: sem camadas de tradução, sem input lag, sem desculpas.</p>
+
+          <ul class="checklist">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              Engenharia reversa de binários originais
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              Recompilação estática para código nativo
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              Zero emulação, zero atalhos
+            </li>
+          </ul>
+        </div>
+
+        <aside class="manifesto reveal" data-delay="1">
+          <svg class="quote-mark" width="38" height="29" viewBox="0 0 34 26" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="quoteGradient" x1="0" y1="0" x2="34" y2="26" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#e9d5ff"/>
+                <stop offset="0.55" stop-color="#c084fc"/>
+                <stop offset="1" stop-color="#a855f7"/>
+              </linearGradient>
+            </defs>
+            <path d="M0 26V15.4C0 6.9 4.6 1.5 13 0l1.8 3.7C9.6 5.6 6.7 8.7 6.6 12.4H14V26H0Zm20 0V15.4C20 6.9 24.6 1.5 33 0l1.8 3.7c-5.2 1.9-8.1 5-8.2 8.7H34V26H20Z" fill="url(#quoteGradient)"/>
+          </svg>
+          <p>Se não roda nativo, não conta.</p>
+          <span class="manifesto-by">— Filosofia Zick Labs</span>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section container" id="equipe">
+      <div class="section-head reveal">
+        <p class="label">// A equipe</p>
+        <h2>As mentes por trás da bancada.</h2>
+      </div>
+
+      <div class="team-grid">
+        <article class="team-card reveal">
+          <div class="avatar" aria-hidden="true">
+            <div class="avatar-inner"><span>SA</span></div>
+          </div>
+          <h3>Sr. Aluisio</h3>
+          <span class="role">Fundador · Engenharia de Recomp</span>
+          <p>Cuida da engenharia reversa e da direção técnica de cada projeto. É quem transforma binário antigo em código novo — e quem não dorme até o build rodar.</p>
+          <ul class="tags">
+            <li>Engenharia reversa</li>
+            <li>Ports nativos</li>
+            <li>Direção técnica</li>
+          </ul>
+        </article>
+
+        <article class="team-card reveal" data-delay="1">
+          <div class="avatar" aria-hidden="true">
+            <div class="avatar-inner"><span>SS</span></div>
+          </div>
+          <h3>Sr. Samuel</h3>
+          <span class="role">Co-fundador · Engenharia de Software</span>
+          <p>Responsável pela base de código e pelas ferramentas internas do estúdio. Garante que todo projeto saia limpo, testado e redondo antes de chegar ao seu PC.</p>
+          <ul class="tags">
+            <li>C++</li>
+            <li>Ferramentas internas</li>
+            <li>QA</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta-band container">
+      <div class="cta-inner reveal">
+        <div>
+          <p class="label">// Próximo experimento</p>
+          <h2>O primeiro projeto já está na forja.</h2>
+        </div>
+        <a class="btn btn-primary" href="projetos.html">
+          Ver o que vem por aí
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="" width="40" height="40">
+        <div>
+          <strong>ZICK <span>LABS</span></strong>
+          <p>Recompilando clássicos com código nativo e respeito ao original.</p>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="Navegação do rodapé">
+        <a href="index.html">Início</a>
+        <a href="index.html#estudio">O estúdio</a>
+        <a href="index.html#equipe">Equipe</a>
+        <a href="projetos.html">Projetos</a>
+      </nav>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="year">2026</span> Zick Labs. Todos os direitos reservados.</span>
+        <span>Feito à mão, como deve ser.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
